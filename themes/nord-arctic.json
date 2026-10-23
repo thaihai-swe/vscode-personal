@@ -549,7 +549,7 @@
     "tab.hoverBorder": "#00000000",
     "tab.hoverForeground": "#d8dee9",
     "tab.inactiveBackground": "#3b4252cc",
-    "tab.inactiveForeground": "#eceff4",
+    "tab.inactiveForeground": "#9aa5b8",
     "tab.inactiveModifiedBorder": "#434c5e",
     "tab.lastPinnedBorder": "#4c566a",
     "tab.selectedBackground": "#3b425290",
