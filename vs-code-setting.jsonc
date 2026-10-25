@@ -364,6 +364,10 @@
     // ----------------------------------------------------------------------
     // Integrated GPU rendering, persistent sessions, and ergonomic tabs.
     // ======================================================================
+    "terminal.integrated.tabs.enabled": true,
+    "terminal.integrated.tabs.hideCondition": "never",
+    "terminal.integrated.tabs.location": "right",
+    "terminal.integrated.tabs.showActiveTerminal": "always",
     "terminal.integrated.minimumContrastRatio": 7,
     "terminal.integrated.smoothScrolling": true,
     "terminal.integrated.stickyScroll.enabled": true,
@@ -1015,21 +1019,22 @@
         ".editor-actions .action-label:active": {
             "transform": "scale(0.94)"
         },
-        ".tabs-container": {
+        ".editor-group-container .tabs-container": {
             "background-image": "none",
             "border-bottom": "none",
             "scrollbar-width": "none",
             "display": "flex",
             "align-items": "center",
-            "gap": "4px"
+            "gap": "4px",
+            "opacity": "1 !important"
         },
         // Hidden at rest for aesthetics, thin bar appears on hover so users
         // know tabs overflow and can scroll to find hidden files.
-        ".tabs-container::-webkit-scrollbar": {
+        ".editor-group-container .tabs-container::-webkit-scrollbar": {
             "height": "3px",
             "display": "none"
         },
-        ".tabs-container:hover::-webkit-scrollbar": {
+        ".editor-group-container .tabs-container:hover::-webkit-scrollbar": {
             "display": "block"
         },
         ".tab, .tab > .tab-fill": {
@@ -1218,9 +1223,6 @@
         ".tab.last-pinned-tab::after": {
             "display": "none !important"
         },
-        ".editor-group-container .tabs-container": {
-            "opacity": "1 !important"
-        },
         // Fix #8: dirty dot (unsaved indicator) always renders at full opacity
         // even when inactive group tab bar is dimmed to 0.85.
         ".editor-group-container .tabs-container .tab :is(.dirty, .codicon-modifier-modified)": {
@@ -1296,26 +1298,33 @@
             "border-bottom": "none !important"
         },
         ".part.panel.bottom .terminal-outer-container": {
-            "border-left": "1px solid var(--nb-border-subtle) !important",
-            "border-radius": "0 0 0 var(--nb-radius-panel)",
-            "box-sizing": "border-box",
-            "overflow": "hidden",
-            "isolation": "isolate"
+            "box-sizing": "border-box"
         },
         ".part.panel.bottom .terminal.xterm": {
             "border-radius": "0 0 0 var(--nb-radius-panel)",
             "padding": "4px 6px !important"
         },
-        ".part.panel.bottom .terminal-tabs-entry": {
+        ":is(.part.panel, .pane-body.integrated-terminal) .tabs-container": {
+            "height": "100% !important",
+            "display": "flex !important",
+            "flex-direction": "column !important",
+            "gap": "0 !important"
+        },
+        ":is(.part.panel, .pane-body.integrated-terminal) .tabs-list-container": {
+            "height": "100% !important",
+            "display": "flex !important",
+            "flex-direction": "column !important",
+            "flex": "1 1 auto !important"
+        },
+        ":is(.part.panel, .pane-body.integrated-terminal) .terminal-tabs-entry": {
             "border-radius": "var(--nb-radius-item)",
-            "margin": "2px 4px !important",
-            "padding": "4px 8px !important",
+            "padding": "0 8px !important",
             "transition": "background-color var(--nb-motion-fast) var(--nb-ease-out), color var(--nb-motion-fast) var(--nb-ease-out)"
         },
-        ".part.panel.bottom .terminal-tabs-entry:hover": {
+        ":is(.part.panel, .pane-body.integrated-terminal) .terminal-tabs-entry:hover": {
             "background-color": "var(--nb-surface-highlight) !important"
         },
-        ".part.panel.bottom .terminal-tabs-entry.has-focus, .part.panel.bottom .terminal-tabs-entry:focus": {
+        ":is(.part.panel, .pane-body.integrated-terminal) .terminal-tabs-entry.has-focus, :is(.part.panel, .pane-body.integrated-terminal) .terminal-tabs-entry:focus": {
             "background-color": "var(--vscode-list-focusBackground, var(--nb-surface-active)) !important",
             "box-shadow": "inset 0 0 0 1px var(--nb-focus) !important"
         },
@@ -2023,9 +2032,5 @@
     "editor.ghostText.enabled": true,
     "workbench.editor.inlineSuggest.support.enabled": true,
     "diffEditor.overviewRulerBorder": true,
-    "notebook.stickyScroll.enabled": true,
-    "terminal.integrated.tabs.enabled": true,
-    "terminal.integrated.tabs.hideCondition": "never",
-    "terminal.integrated.tabs.location": "right",
-    "terminal.integrated.tabs.showActiveTerminal": "always"
+    "notebook.stickyScroll.enabled": true
 }
