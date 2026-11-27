@@ -19,6 +19,8 @@ Nord’s architecture is the shared grammar: Polar Night / Snow Storm for surfac
 - **Reading / Research Dark** — deep botanical charcoal (`#171c1a`) and soft sage-gray text (`#d9e1d8`) with bright but controlled syntax accents, matching six-hue guides, and notebook surfaces tuned for dark mode. The paired theme for research and coding at night.
 - **Sage Botanic** — serene mint-tinted paper (`#f5f8f5`) with crisp slate text (`#242d38`), forest green, teal, and amber syntax.
 - **Proof** — warm paper surface (`#f5f3ed`) with dark olive-charcoal ink (`#2f312d`), restrained forest green (`#3d755d`) and slate-blue (`#365f7c`) accents, inspired by ChatGPT & Codex Proof aesthetics.
+- **Claude Light** — Anthropic-inspired warm alabaster parchment (`#faf9f5`) and crisp charcoal ink (`#1f1e1c`) with signature terracotta (`#c15f3c`), editorial slate-blue, mineral teal, botanical sage, and warm ochre syntax accents, paired with 6-hue warm bracket guides.
+- **Claude Dark** — Claude.ai-inspired warm obsidian charcoal (`#262624`) on recessed espresso chrome (`#1b1b19`) with warm ivory text (`#ecebe4`), signature terracotta coral (`#d97757`), and calm low-glare editorial syntax colors for long sessions.
 
 ### Classic Preserved Suites
 

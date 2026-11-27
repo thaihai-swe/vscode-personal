@@ -26,7 +26,7 @@
     "workbench.preferredDarkColorTheme": "Zed Dark",
     "workbench.preferredLightColorTheme": "Zed Light",
     "window.autoDetectColorScheme": true,
-    "workbench.iconTheme": "zed-icons-colored",
+    "workbench.iconTheme": "material-icon-theme",
     "workbench.startupEditor": "welcomePage",
     "window.titleBarStyle": "custom",
     "window.commandCenter": true,
@@ -1298,7 +1298,11 @@
             "border-bottom": "none !important"
         },
         ".part.panel.bottom .terminal-outer-container": {
-            "box-sizing": "border-box"
+            "border-left": "1px solid var(--nb-border-subtle) !important",
+            "border-radius": "0 0 0 var(--nb-radius-panel)",
+            "box-sizing": "border-box",
+            "overflow": "hidden",
+            "isolation": "isolate"
         },
         ".part.panel.bottom .terminal.xterm": {
             "border-radius": "0 0 0 var(--nb-radius-panel)",
@@ -2004,10 +2008,16 @@
         "editor.tabSize": 4
     },
     "[markdown]": {
+        "editor.fontSize": 16.5,
+        "editor.lineHeight": 28,
+        "editor.letterSpacing": 0.2,
+        "editor.wrappingStrategy": "advanced",
+        "editor.wordWrap": "on",
+        "editor.renderLineHighlight": "none",
+        "editor.unicodeHighlight.ambiguousCharacters": false,
         "editor.formatOnSave": false,
         "editor.formatOnType": false,
         "editor.formatOnPaste": false,
-        "editor.wordWrap": "on",
         "editor.quickSuggestions": {
             "comments": "off",
             "strings": "on",
@@ -2015,8 +2025,9 @@
         }
     },
     "markdown.preview.fontFamily": "'SF Mono', 'SFMono-Regular', 'Lilex', 'JetBrains Mono', 'JetBrainsMono Nerd Font', 'IBM Plex Mono', 'Monaspace Neon', 'Fira Code', 'Menlo', 'Monaco', monospace",
-    "markdown.preview.fontSize": 15,
-    "markdown.preview.lineHeight": 1.6,
+    "markdown.preview.fontSize": 17,
+    "markdown.preview.lineHeight": 1.7,
+    "markdown.preview.typographer": true,
     "[yaml]": {
         "editor.tabSize": 2,
         "editor.insertSpaces": true

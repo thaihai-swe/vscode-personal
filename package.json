@@ -1,7 +1,7 @@
 {
   "name": "islands-studio-theme",
   "displayName": "Islands Studio Theme",
-  "description": "A refined island-architecture theme system for VS Code featuring floating surfaces, tactile specular glass, and 14 curated palettes (Islands, Nord, Editorial, Sage, Proof, Nova, Solarized, and Zed).",
+  "description": "A refined island-architecture theme system for VS Code featuring floating surfaces, tactile specular glass, and 17 curated palettes (Islands, Claude, Nord, Editorial, Sage, Proof, Nova, Solarized, and Zed).",
   "version": "0.0.1",
   "publisher": "note-book",
   "license": "MIT",
@@ -29,7 +29,10 @@
     "long session",
     "css",
     "frontend",
-    "low eye strain"
+    "low eye strain",
+    "claude",
+    "anthropic",
+    "terracotta"
   ],
   "contributes": {
     "themes": [
@@ -67,6 +70,16 @@
         "label": "Proof",
         "uiTheme": "vs",
         "path": "./themes/proof.json"
+      },
+      {
+        "label": "Claude Light",
+        "uiTheme": "vs",
+        "path": "./themes/claude-light.json"
+      },
+      {
+        "label": "Claude Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/claude-dark.json"
       },
       {
         "label": "Rosé Pine Dawn",
