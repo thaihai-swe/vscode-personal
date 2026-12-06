@@ -452,9 +452,21 @@
     // ----------------------------------------------------------------------
     // Floating island architecture, tactile specular glass reflections,
     // Raycast/Spotlight modals, Dynamic Island segmented status bar chips,
-    // floating pill tabs, and theme-adaptive OKLCH depth physics. Built for long-session ergonomics.
+    // ======================================================================
+    // 13. Custom UI Style: Electron macOS Chrome & Stylesheet
+    // ----------------------------------------------------------------------
+    // Native macOS hiddenInset titlebar with aligned traffic lights +
+    // floating island panels, pill tabs, and theme-adaptive OKLCH depth.
     // Requires Custom UI Style extension.
     // ======================================================================
+    "custom-ui-style.electron": {
+        "titleBarStyle": "hiddenInset",
+        "trafficLightPosition": {
+            "x": 14,
+            "y": 11
+        },
+        "experimentalDarkMode": true
+    },
     "custom-ui-style.stylesheet": {
         // ------------------------------------------------------------------
         // A. Design tokens & CSS custom properties (Base / Light / Fallback)
@@ -603,8 +615,8 @@
             "--nb-shadow-spotlight": "0 24px 54px -8px color-mix(in srgb, var(--vscode-widget-shadow) 18%, transparent), 0 6px 18px color-mix(in srgb, var(--vscode-widget-shadow) 8%, transparent)",
             "--nb-shadow-soft": "0 2px 6px color-mix(in srgb, var(--vscode-widget-shadow) 5%, transparent)",
             "--nb-pill-shadow": "inset 0 1px 2px color-mix(in srgb, var(--vscode-editorWidget-background, var(--vscode-sideBar-background)) 80%, transparent), 0 1px 3px color-mix(in srgb, var(--vscode-widget-shadow) 6%, transparent)",
-            "--nb-tab-surface-active": "#d1def5",
-            "--nb-tab-border-active": "#b2c6ee",
+            "--nb-tab-surface-active": "color-mix(in oklch, var(--nb-focus) 14%, var(--vscode-editor-background, var(--nb-surface-raised)))",
+            "--nb-tab-border-active": "color-mix(in oklch, var(--nb-focus) 36%, transparent)",
             "--nb-tab-surface-inactive": "color-mix(in oklch, var(--vscode-foreground) 6%, transparent)",
             "--nb-tab-border-inactive": "color-mix(in oklch, var(--vscode-foreground) 16%, transparent)",
             "--nb-tab-border-hover": "color-mix(in oklch, var(--vscode-foreground) 24%, transparent)",
@@ -649,12 +661,15 @@
         // F. Window Titlebar & Command Center Spotlight Pill
         // ------------------------------------------------------------------
         ".part.titlebar": {
-            "background-color": "var(--vscode-editor-background, transparent) !important",
+            "background-color": "var(--nb-canvas) !important",
             "border-bottom": "1px solid var(--nb-border-subtle) !important",
-            "height": "34px !important",
-            "min-height": "34px !important",
+            "height": "36px !important",
+            "min-height": "36px !important",
             "box-shadow": "none",
             "transition": "none"
+        },
+        ".monaco-workbench.mac .part.titlebar": {
+            "padding-left": "76px !important"
         },
         ".part.titlebar .action-label": {
             "border-radius": "var(--nb-radius-item)",
@@ -664,15 +679,16 @@
             "border-radius": "var(--nb-radius-pill)",
             "overflow": "hidden",
             "border": "1px solid var(--nb-border-subtle)",
-            "background": "color-mix(in oklch, var(--vscode-foreground) 4%, transparent)",
-            "box-shadow": "none",
-            "padding": "0 6px",
+            "background": "color-mix(in oklch, var(--vscode-foreground) 5%, var(--nb-surface))",
+            "box-shadow": "var(--nb-shadow-xs)",
+            "padding": "0 8px",
+            "height": "24px !important",
             "transition": "border-color var(--nb-motion-fast) var(--nb-ease-out), background-color var(--nb-motion-fast) var(--nb-ease-out), box-shadow var(--nb-motion-fast) var(--nb-ease-out)"
         },
-        ".command-center-center:hover": {
-            "background": "color-mix(in oklch, var(--vscode-foreground) 8%, transparent) !important",
+        ".command-center-center:hover, .command-center-center:focus-within": {
+            "background": "color-mix(in oklch, var(--vscode-foreground) 9%, var(--nb-surface)) !important",
             "border-color": "var(--nb-border-soft) !important",
-            "box-shadow": "var(--nb-shadow-xs)"
+            "box-shadow": "var(--nb-shadow-sm)"
         },
         ".command-center-center :is(button, .action-item)": {
             "border-radius": "var(--nb-radius-sm)"
@@ -692,7 +708,7 @@
             "margin": "var(--nb-panel-top) 0 var(--nb-panel-bottom) var(--nb-panel-gap) !important",
             "border-radius": "var(--nb-radius-panel)",
             "border": "1px solid var(--nb-border-soft)",
-            "box-shadow": "var(--nb-surface-shadow)",
+            "box-shadow": "var(--nb-surface-shadow), var(--nb-glass-inset)",
             "background-color": "var(--vscode-activityBar-background, var(--nb-surface)) !important",
             "width": "42px !important",
             "min-width": "38px !important",
@@ -800,7 +816,7 @@
             "min-height": "0",
             "border-radius": "var(--nb-radius-panel)",
             "border": "1px solid var(--nb-border-soft)",
-            "box-shadow": "var(--nb-surface-shadow)",
+            "box-shadow": "var(--nb-surface-shadow), var(--nb-glass-inset)",
             "box-sizing": "border-box"
         },
         // Sidebar and auxiliary bar can clip content safely (overflow hidden for border-radius)
@@ -818,6 +834,10 @@
             "background-image": "none !important",
             "transition": "none",
             "isolation": "isolate"
+        },
+        ".part.editor .editor-group-container": {
+            "border-radius": "var(--nb-radius-panel)",
+            "overflow": "hidden"
         },
         ".monaco-workbench.linux .part.editor > .content": {
             "padding-top": "0 !important"
@@ -1060,7 +1080,7 @@
             "padding": "0 12px",
             "cursor": "pointer",
             "user-select": "none",
-            "transition": "all var(--nb-motion-fast) var(--nb-ease-out)"
+            "transition": "background-color var(--nb-motion-fast) var(--nb-ease-out), border-color var(--nb-motion-fast) var(--nb-ease-out), color var(--nb-motion-fast) var(--nb-ease-out), box-shadow var(--nb-motion-fast) var(--nb-ease-out), opacity var(--nb-motion-fast) var(--nb-ease-out)"
         },
         ".tab:not(.active), .tab:not(.active) > .tab-fill": {
             "background-color": "var(--nb-tab-surface-inactive) !important",
@@ -1348,7 +1368,7 @@
         // a scroll container or BFC — inner sub-menus and dropdowns can escape.
         ".quick-input-widget, .monaco-dialog-box, .notification-toast, .notifications-center, .monaco-menu": {
             "border-radius": "var(--nb-radius-widget)",
-            "background-color": "var(--nb-surface-raised) !important",
+            "background-color": "color-mix(in oklch, var(--nb-surface-raised) 88%, transparent) !important",
             "overflow": "clip",
             "border": "1px solid var(--nb-border-soft)",
             "box-shadow": "var(--nb-shadow-spotlight), var(--nb-glass-inset) !important",
@@ -1359,13 +1379,12 @@
         // no longer silently truncated. VS Code manages internal scroll itself.
         ".suggest-widget, .monaco-hover": {
             "border-radius": "var(--nb-radius-widget)",
-            "background-color": "var(--vscode-editorWidget-background, var(--nb-surface-raised)) !important",
+            "background-color": "color-mix(in oklch, var(--vscode-editorWidget-background, var(--nb-surface-raised)) 92%, transparent) !important",
             "overflow": "clip",
             "border": "1px solid var(--nb-border-soft)",
-            "box-shadow": "var(--nb-widget-shadow) !important"
-        },
-        ".quick-input-widget, .monaco-dialog-box, .notifications-center, .monaco-menu": {
-            "animation": "nb-settle-in var(--nb-motion-slow) var(--nb-ease-out) both"
+            "box-shadow": "var(--nb-widget-shadow), var(--nb-glass-inset) !important",
+            "backdrop-filter": "var(--nb-glass-blur) !important",
+            "-webkit-backdrop-filter": "var(--nb-glass-blur) !important"
         },
         ".quick-input-widget": {
             "padding": "4px !important"
@@ -1457,7 +1476,6 @@
         // ------------------------------------------------------------------
         ".notification-toast": {
             "border-radius": "var(--nb-radius-card)",
-            "animation": "nb-toast-in var(--nb-motion-slow) var(--nb-ease-out) both",
             "border": "1px solid var(--nb-border-soft)",
             "box-shadow": "var(--nb-widget-shadow), var(--nb-glass-inset) !important"
         },
@@ -1567,8 +1585,7 @@
         // transparent focusBorder or button background.
         ".monaco-workbench :is(button, [role='button'], [role='tab'], input, textarea, select, [tabindex]:not([tabindex='-1'])):focus-visible": {
             "box-shadow": "var(--nb-ring) !important",
-            "outline": "none !important",
-            "border-radius": "var(--nb-radius-item)"
+            "outline": "none !important"
         },
         ".monaco-workbench :is(input, textarea, [role='textbox']):focus-visible": {
             "outline": "none",
@@ -1609,11 +1626,11 @@
         ".part.statusbar .statusbar-item": {
             "border-radius": "var(--nb-radius-pill) !important",
             "padding": "1px 8px !important",
-            "margin": "3px 2px !important",
+            "margin": "3px 1px !important",
             "height": "calc(100% - 6px) !important",
-            "background-color": "color-mix(in oklch, var(--vscode-statusBar-background, var(--nb-canvas)) 88%, var(--vscode-foreground) 12%) !important",
-            "border": "1px solid var(--nb-border) !important",
-            "box-shadow": "inset 0 1px 0 color-mix(in srgb, var(--vscode-editor-background, transparent) 12%, transparent), 0 1px 2px color-mix(in srgb, var(--vscode-widget-shadow) 16%, transparent) !important",
+            "background-color": "transparent !important",
+            "border": "1px solid transparent !important",
+            "box-shadow": "none !important",
             "color": "var(--vscode-statusBar-foreground, var(--vscode-foreground)) !important",
             "font-size": "var(--nb-font-size-small)",
             "font-weight": "500",
@@ -1623,7 +1640,7 @@
         },
         ".part.statusbar .statusbar-item:hover": {
             "background-color": "var(--nb-surface-highlight) !important",
-            "border-color": "var(--nb-border-hover) !important",
+            "border-color": "var(--nb-border-soft) !important",
             "box-shadow": "var(--nb-shadow-xs) !important",
             "transform": "translateY(-0.5px)"
         },
@@ -1812,6 +1829,8 @@
                 "--nb-border-soft": "var(--vscode-widget-border, var(--vscode-panel-border, transparent))",
                 "--nb-border-subtle": "var(--vscode-widget-border, var(--vscode-panel-border, transparent))",
                 "--nb-border-hover": "var(--vscode-focusBorder, var(--vscode-foreground))",
+                "--nb-tab-surface-active": "var(--vscode-tab-activeBackground, var(--vscode-editor-background))",
+                "--nb-tab-border-active": "var(--vscode-tab-border, var(--vscode-focusBorder, transparent))",
                 "--nb-tab-surface-inactive": "transparent",
                 "--nb-tab-border-inactive": "var(--vscode-tab-border, transparent)",
                 "--nb-tab-border-hover": "var(--vscode-focusBorder, var(--vscode-foreground))",
@@ -1890,7 +1909,7 @@
             }
         },
         "@media (prefers-reduced-motion: no-preference)": {
-            ".quick-input-widget, .monaco-dialog-box": {
+            ".quick-input-widget, .monaco-dialog-box, .notifications-center, .monaco-menu": {
                 "animation": "nb-settle-in var(--nb-motion-slow) var(--nb-ease-out) both"
             },
             ".notification-toast": {
