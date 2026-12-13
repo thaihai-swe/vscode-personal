@@ -465,7 +465,11 @@
             "x": 14,
             "y": 11
         },
-        "experimentalDarkMode": true
+        "experimentalDarkMode": true,
+        "transparent": true,
+        "backgroundColor": "#00000000",
+        "vibrancy": "under-window",
+        "visualEffectState": "active"
     },
     "custom-ui-style.stylesheet": {
         // ------------------------------------------------------------------
@@ -623,8 +627,16 @@
             "--nb-tab-surface-hover": "color-mix(in oklch, var(--vscode-foreground) 11%, transparent)"
         },
         // ------------------------------------------------------------------
-        // D. High Contrast Mode
+        // D. High Contrast Mode & macOS Native Vibrancy
         // ------------------------------------------------------------------
+        ".monaco-workbench.mac.vs-dark, .vs-dark .monaco-workbench.mac": {
+            "--nb-canvas": "color-mix(in oklch, var(--vscode-activityBar-background, var(--vscode-sideBar-background)) 74%, transparent)",
+            "--nb-surface": "color-mix(in oklch, var(--vscode-sideBar-background) 88%, transparent)"
+        },
+        ".monaco-workbench.mac.vs, .vs .monaco-workbench.mac": {
+            "--nb-canvas": "color-mix(in oklch, var(--vscode-sideBar-background) 78%, transparent)",
+            "--nb-surface": "color-mix(in oklch, var(--vscode-sideBar-background) 90%, transparent)"
+        },
         ".monaco-workbench.hc-black, .monaco-workbench.hc-light": {
             "--nb-glass-blur": "none",
             "--nb-blur-strong": "none",
@@ -822,7 +834,7 @@
         // Sidebar and auxiliary bar can clip content safely (overflow hidden for border-radius)
         ".part.sidebar, .part.auxiliarybar": {
             "overflow": "hidden",
-            "background-color": "var(--vscode-sideBar-background, var(--nb-surface)) !important",
+            "background-color": "var(--nb-surface) !important",
             "background-image": "none !important"
         },
         // Editor uses overflow: visible so Peek Definition, Peek References,
@@ -1896,9 +1908,10 @@
             }
         },
         "@media (prefers-reduced-transparency: reduce)": {
-            ".monaco-workbench": {
+            ".monaco-workbench, .monaco-workbench.mac.vs-dark, .monaco-workbench.mac.vs, .vs-dark .monaco-workbench.mac, .vs .monaco-workbench.mac": {
                 "--nb-glass-blur": "none",
                 "--nb-blur-strong": "none",
+                "--nb-canvas": "var(--vscode-activityBar-background, var(--vscode-sideBar-background))",
                 "--nb-surface": "var(--vscode-sideBar-background)",
                 "--nb-surface-raised": "var(--vscode-editorWidget-background)",
                 "--nb-surface-elevated": "var(--vscode-editorWidget-background)"
