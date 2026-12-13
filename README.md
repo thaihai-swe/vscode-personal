@@ -65,3 +65,9 @@ contrast.
 npx vsce package
 code --install-extension islands-studio-theme-0.0.1.vsix
 ```
+
+## Zed configuration
+
+The `zed/` directory is the live Zed editor configuration (settings and custom
+themes), symlinked from `~/.config/zed`. See [`zed/README.md`](zed/README.md),
+and use `scripts/zed-install.sh` / `scripts/zed-sync.sh` to install or sync it.
