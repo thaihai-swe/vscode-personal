@@ -1,0 +1,16 @@
+{
+  "languages": {
+    "Markdown": {
+      "tab_size": 2,
+      "soft_wrap": "editor_width",
+      "show_wrap_guides": false,
+      "remove_trailing_whitespace_on_save": false,
+      "format_on_save": "off"
+    },
+    "SQL": {
+      "tab_size": 4,
+      "soft_wrap": "none",
+      "format_on_save": "off"
+    }
+  }
+}

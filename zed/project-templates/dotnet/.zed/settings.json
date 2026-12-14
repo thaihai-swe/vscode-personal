@@ -1,0 +1,48 @@
+{
+  "languages": {
+    "CSharp": {
+      "tab_size": 4,
+      "hard_tabs": false,
+      "preferred_line_length": 120,
+      "format_on_save": "on"
+    }
+  },
+  "file_scan_exclusions": [
+    "**/.git",
+    "**/.DS_Store",
+    "**/Thumbs.db",
+    "**/.svn",
+    "**/.hg",
+    "**/.idea",
+    "**/.vs",
+    "**/coverage",
+    "**/__pycache__",
+    "**/.pytest_cache",
+    "**/.next",
+    "**/.nuxt",
+    "**/.turbo",
+    "**/.cache",
+    "**/.mypy_cache",
+    "**/.ruff_cache",
+    "**/.tox",
+    "**/.parcel-cache",
+    "**/.angular",
+    "**/.svelte-kit",
+    "**/.astro",
+    "**/.output",
+    "**/.serverless",
+    "**/.pnpm-store",
+    "**/node_modules",
+    "**/.venv",
+    "**/venv",
+    "**/.gradle",
+    "**/TestResults",
+    "**/.coverage",
+    "**/htmlcov",
+    "**/.terraform",
+    "**/.terragrunt-cache",
+    "**/.nox",
+    "**/bin",
+    "**/obj"
+  ]
+}
