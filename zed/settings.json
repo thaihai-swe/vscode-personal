@@ -23,8 +23,11 @@
     "trust_all_worktrees": true
   },
   "centered_layout": {
-    "right_padding": 0.05,
+    "right_padding": 0.0,
     "left_padding": 0.0
+  },
+  "markdown_preview": {
+    "limit_content_width": false
   },
   "fullscreen_mode": "simple",
   "telemetry": {
