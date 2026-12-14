@@ -1,0 +1,1438 @@
+{
+  "editor.fontSize": {
+    "status": "converted",
+    "target": "buffer_font_size",
+    "value": 15
+  },
+  "editor.fontWeight": {
+    "status": "converted",
+    "target": "buffer_font_weight",
+    "value": "400"
+  },
+  "editor.mouseWheelZoom": {
+    "status": "converted",
+    "target": "mouse_wheel_zoom",
+    "value": false
+  },
+  "editor.fastScrollSensitivity": {
+    "status": "converted",
+    "target": "fast_scroll_sensitivity",
+    "value": 5
+  },
+  "editor.mouseWheelScrollSensitivity": {
+    "status": "converted",
+    "target": "scroll_sensitivity",
+    "value": 1
+  },
+  "editor.cursorSurroundingLines": {
+    "status": "converted",
+    "target": "vertical_scroll_margin",
+    "value": 8
+  },
+  "editor.renderWhitespace": {
+    "status": "converted",
+    "target": "show_whitespaces",
+    "value": "boundary"
+  },
+  "editor.renderLineHighlight": {
+    "status": "converted",
+    "target": "current_line_highlight",
+    "value": "line"
+  },
+  "editor.selectionHighlight": {
+    "status": "converted",
+    "target": "selection_highlight",
+    "value": true
+  },
+  "editor.formatOnPaste": {
+    "status": "converted",
+    "target": "auto_indent_on_paste",
+    "value": true
+  },
+  "editor.formatOnType": {
+    "status": "converted",
+    "target": "use_on_type_format",
+    "value": false
+  },
+  "editor.linkedEditing": {
+    "status": "converted",
+    "target": "linked_edits",
+    "value": true
+  },
+  "editor.hover.delay": {
+    "status": "converted",
+    "target": "hover_popover_delay",
+    "value": 300
+  },
+  "editor.hover.sticky": {
+    "status": "converted",
+    "target": "hover_popover_sticky",
+    "value": true
+  },
+  "editor.parameterHints.enabled": {
+    "status": "converted",
+    "target": "auto_signature_help",
+    "value": true
+  },
+  "editor.guides.indentation": {
+    "status": "converted",
+    "target": "indent_guides.enabled",
+    "value": true
+  },
+  "editor.bracketPairColorization.enabled": {
+    "status": "converted",
+    "target": "colorize_brackets",
+    "value": true
+  },
+  "editor.stickyScroll.enabled": {
+    "status": "converted",
+    "target": "sticky_scroll.enabled",
+    "value": true
+  },
+  "editor.minimap.maxColumn": {
+    "status": "converted",
+    "target": "minimap.max_width_columns",
+    "value": 120
+  },
+  "workbench.sideBar.location": {
+    "status": "converted",
+    "target": "project_panel.dock",
+    "value": "left"
+  },
+  "workbench.statusBar.visible": {
+    "status": "converted",
+    "target": "status_bar.show",
+    "value": true
+  },
+  "workbench.editor.enablePreview": {
+    "status": "converted",
+    "target": "preview_tabs.enabled",
+    "value": false
+  },
+  "workbench.editor.showIcons": {
+    "status": "converted",
+    "target": "tabs.file_icons",
+    "value": true
+  },
+  "workbench.editor.revealIfOpen": {
+    "status": "converted",
+    "target": "reveal_if_open",
+    "value": true
+  },
+  "workbench.tree.indent": {
+    "status": "converted",
+    "target": "project_panel.indent_size",
+    "value": 14
+  },
+  "explorer.autoReveal": {
+    "status": "converted",
+    "target": "project_panel.auto_reveal_entries",
+    "value": "focusNoScroll"
+  },
+  "explorer.compactFolders": {
+    "status": "converted",
+    "target": "project_panel.auto_fold_dirs",
+    "value": false
+  },
+  "search.searchOnType": {
+    "status": "converted",
+    "target": "search.search_on_type",
+    "value": true
+  },
+  "search.smartCase": {
+    "status": "converted",
+    "target": "use_smartcase_search",
+    "value": true
+  },
+  "files.insertFinalNewline": {
+    "status": "converted",
+    "target": "ensure_final_newline_on_save",
+    "value": true
+  },
+  "terminal.integrated.fontSize": {
+    "status": "converted",
+    "target": "terminal.font_size",
+    "value": 15
+  },
+  "terminal.integrated.fontWeight": {
+    "status": "converted",
+    "target": "terminal.font_weight",
+    "value": "400"
+  },
+  "terminal.integrated.copyOnSelection": {
+    "status": "converted",
+    "target": "terminal.copy_on_select",
+    "value": true
+  },
+  "git.autofetch": {
+    "status": "converted",
+    "target": "git.auto_fetch.enabled",
+    "value": true
+  },
+  "markdown.preview.fontSize": {
+    "status": "converted",
+    "target": "markdown_preview.font_size",
+    "value": 17
+  },
+  "editor.inlineSuggest.enabled": {
+    "status": "converted",
+    "target": "show_edit_predictions",
+    "value": true
+  },
+  "editor.fontFamily": {
+    "status": "transformed",
+    "target": "buffer_font_family",
+    "value": "SF Mono"
+  },
+  "terminal.integrated.fontFamily": {
+    "status": "transformed",
+    "target": "terminal.font_family",
+    "value": "SF Mono"
+  },
+  "markdown.preview.fontFamily": {
+    "status": "transformed",
+    "target": "markdown_preview.font_family",
+    "value": "SF Mono"
+  },
+  "editor.lineHeight": {
+    "status": "transformed",
+    "target": "buffer_line_height",
+    "value": {
+      "custom": 1.6
+    }
+  },
+  "terminal.integrated.lineHeight": {
+    "status": "transformed",
+    "target": "terminal.line_height",
+    "value": {
+      "custom": 1.2
+    }
+  },
+  "editor.wordWrap": {
+    "status": "transformed",
+    "target": "soft_wrap",
+    "value": "none"
+  },
+  "editor.cursorStyle": {
+    "status": "transformed",
+    "target": "cursor_shape",
+    "value": "bar"
+  },
+  "editor.cursorBlinking": {
+    "status": "transformed",
+    "target": "cursor_blink",
+    "value": true
+  },
+  "editor.formatOnSave": {
+    "status": "transformed",
+    "target": "format_on_save",
+    "value": "on"
+  },
+  "editor.minimap.enabled": {
+    "status": "transformed",
+    "target": "minimap.show",
+    "value": "always"
+  },
+  "editor.minimap.showSlider": {
+    "status": "transformed",
+    "target": "minimap.thumb",
+    "value": "always"
+  },
+  "editor.hover.enabled": {
+    "status": "transformed",
+    "target": "hover_popover_enabled",
+    "value": true
+  },
+  "editor.semanticHighlighting.enabled": {
+    "status": "transformed",
+    "target": "semantic_tokens",
+    "value": "full"
+  },
+  "terminal.integrated.cursorStyle": {
+    "status": "transformed",
+    "target": "terminal.cursor_shape",
+    "value": "bar"
+  },
+  "terminal.integrated.cursorBlinking": {
+    "status": "transformed",
+    "target": "terminal.blinking",
+    "value": "on"
+  },
+  "terminal.integrated.scrollback": {
+    "status": "partial",
+    "target": "terminal.max_scroll_history_lines",
+    "note": "Retained existing Zed policy; source semantics differ or previous upgrade takes precedence."
+  },
+  "files.trimTrailingWhitespace": {
+    "status": "partial",
+    "target": "remove_trailing_whitespace_on_save",
+    "note": "Retained existing Zed policy; source semantics differ or previous upgrade takes precedence."
+  },
+  "editor.inlayHints.enabled": {
+    "status": "partial",
+    "target": "inlay_hints.enabled",
+    "note": "Retained existing Zed policy; source semantics differ or previous upgrade takes precedence."
+  },
+  "workbench.editor.limit.value": {
+    "status": "partial",
+    "target": "max_tabs",
+    "note": "Retained existing Zed policy; source semantics differ or previous upgrade takes precedence."
+  },
+  "files.exclude": {
+    "status": "partial",
+    "target": "file_scan_exclusions",
+    "note": "Retained existing Zed policy; source semantics differ or previous upgrade takes precedence."
+  },
+  "search.exclude": {
+    "status": "partial",
+    "target": "file_scan_exclusions",
+    "note": "Retained existing Zed policy; source semantics differ or previous upgrade takes precedence."
+  },
+  "files.watcherExclude": {
+    "status": "partial",
+    "target": "file_scan_exclusions",
+    "note": "Retained existing Zed policy; source semantics differ or previous upgrade takes precedence."
+  },
+  "editor.codeActionsOnSave": {
+    "status": "partial",
+    "target": "languages / project code actions",
+    "note": "Retained existing Zed policy; source semantics differ or previous upgrade takes precedence."
+  },
+  "editor.fontLigatures": {
+    "status": "partial",
+    "target": "buffer_font_features",
+    "note": "Retained existing Zed policy; source semantics differ or previous upgrade takes precedence."
+  },
+  "files.autoSave": {
+    "status": "partial",
+    "target": "autosave",
+    "note": "Retained existing Zed policy; source semantics differ or previous upgrade takes precedence."
+  },
+  "files.eol": {
+    "status": "partial",
+    "target": "line_ending",
+    "note": "Retained existing Zed policy; source semantics differ or previous upgrade takes precedence."
+  },
+  "files.simpleDialog.enable": {
+    "status": "partial",
+    "target": "use_system_path_prompts",
+    "note": "Retained existing Zed policy; source semantics differ or previous upgrade takes precedence."
+  },
+  "editor.quickSuggestions": {
+    "status": "partial",
+    "target": "show_completions_on_input",
+    "note": "Retained existing Zed policy; source semantics differ or previous upgrade takes precedence."
+  },
+  "editor.wrappingIndent": {
+    "status": "partial",
+    "target": "soft_wrap_indent",
+    "note": "Retained existing Zed policy; source semantics differ or previous upgrade takes precedence."
+  },
+  "editor.scrollbar.vertical": {
+    "status": "partial",
+    "target": "scrollbar.axes.vertical",
+    "note": "Retained existing Zed policy; source semantics differ or previous upgrade takes precedence."
+  },
+  "editor.scrollbar.horizontal": {
+    "status": "partial",
+    "target": "scrollbar.axes.horizontal",
+    "note": "Retained existing Zed policy; source semantics differ or previous upgrade takes precedence."
+  },
+  "[javascript]": {
+    "status": "partial",
+    "target": "languages.JavaScript",
+    "children": {
+      "editor.tabSize": "tab_size",
+      "editor.insertSpaces": "hard_tabs"
+    }
+  },
+  "[typescript]": {
+    "status": "partial",
+    "target": "languages.TypeScript",
+    "children": {
+      "editor.tabSize": "tab_size",
+      "editor.insertSpaces": "hard_tabs"
+    }
+  },
+  "[typescriptreact]": {
+    "status": "partial",
+    "target": "languages.TSX",
+    "children": {
+      "editor.tabSize": "tab_size",
+      "editor.insertSpaces": "hard_tabs"
+    }
+  },
+  "[python]": {
+    "status": "partial",
+    "target": "languages.Python",
+    "children": {
+      "editor.tabSize": "tab_size",
+      "editor.insertSpaces": "hard_tabs"
+    }
+  },
+  "[html]": {
+    "status": "partial",
+    "target": "languages.HTML",
+    "children": {
+      "editor.tabSize": "tab_size"
+    }
+  },
+  "[css]": {
+    "status": "partial",
+    "target": "languages.CSS",
+    "children": {
+      "editor.tabSize": "tab_size",
+      "editor.insertSpaces": "hard_tabs",
+      "editor.colorDecorators": "not migrated; language-specific behavior requires review",
+      "editor.foldingStrategy": "not migrated; language-specific behavior requires review",
+      "editor.suggest.showWords": "not migrated; language-specific behavior requires review"
+    }
+  },
+  "[json]": {
+    "status": "partial",
+    "target": "languages.JSON",
+    "children": {
+      "editor.tabSize": "tab_size"
+    }
+  },
+  "[jsonc]": {
+    "status": "partial",
+    "target": "languages.JSONC",
+    "children": {
+      "editor.tabSize": "tab_size"
+    }
+  },
+  "[markdown]": {
+    "status": "partial",
+    "target": "languages.Markdown",
+    "children": {
+      "editor.fontSize": "not migrated; language-specific behavior requires review",
+      "editor.lineHeight": "not migrated; language-specific behavior requires review",
+      "editor.letterSpacing": "not migrated; language-specific behavior requires review",
+      "editor.wrappingStrategy": "not migrated; language-specific behavior requires review",
+      "editor.wordWrap": "soft_wrap",
+      "editor.renderLineHighlight": "not migrated; language-specific behavior requires review",
+      "editor.unicodeHighlight.ambiguousCharacters": "not migrated; language-specific behavior requires review",
+      "editor.formatOnSave": "retained prior language formatting policy",
+      "editor.formatOnType": "not migrated; language-specific behavior requires review",
+      "editor.formatOnPaste": "not migrated; language-specific behavior requires review",
+      "editor.quickSuggestions": "not migrated; language-specific behavior requires review"
+    }
+  },
+  "[yaml]": {
+    "status": "partial",
+    "target": "languages.YAML",
+    "children": {
+      "editor.tabSize": "tab_size",
+      "editor.insertSpaces": "hard_tabs"
+    }
+  },
+  "workbench.colorTheme": {
+    "status": "transformed",
+    "target": "theme",
+    "value": {
+      "mode": "system",
+      "dark": "Zed Dark (VS Code)",
+      "light": "Zed Light (VS Code)"
+    }
+  },
+  "workbench.preferredDarkColorTheme": {
+    "status": "transformed",
+    "target": "theme",
+    "value": {
+      "mode": "system",
+      "dark": "Zed Dark (VS Code)",
+      "light": "Zed Light (VS Code)"
+    }
+  },
+  "workbench.preferredLightColorTheme": {
+    "status": "transformed",
+    "target": "theme",
+    "value": {
+      "mode": "system",
+      "dark": "Zed Dark (VS Code)",
+      "light": "Zed Light (VS Code)"
+    }
+  },
+  "window.autoDetectColorScheme": {
+    "status": "transformed",
+    "target": "theme",
+    "value": {
+      "mode": "system",
+      "dark": "Zed Dark (VS Code)",
+      "light": "Zed Light (VS Code)"
+    }
+  },
+  "files.trimFinalNewlines": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "markdown.updateLinksOnFileMove.enabled": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "editor.pasteAs.enabled": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "markdown.editor.filePaste.enabled": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "markdown.editor.filePaste.copyIntoWorkspace": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "markdown.copyFiles.destination": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "markdown.copyFiles.overwriteBehavior": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "markdown.preview.breaks": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "markdown.preview.linkify": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "markdown.preview.doubleClickToSwitchToEditor": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "window.zoomLevel": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "workbench.iconTheme": {
+    "status": "extension_review",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "workbench.startupEditor": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "window.titleBarStyle": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "window.commandCenter": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "workbench.layoutControl.enabled": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "window.restoreWindows": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "window.title": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "zenMode.centerLayout": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "zenMode.fullScreen": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "zenMode.hideActivityBar": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "zenMode.hideLineNumbers": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "zenMode.hideStatusBar": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "zenMode.restore": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "editor.scrollbar.verticalScrollbarSize": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "editor.scrollbar.horizontalScrollbarSize": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "editor.minimap.side": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "editor.minimap.scale": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "editor.minimap.size": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "editor.minimap.renderCharacters": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "editor.letterSpacing": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "editor.find.addExtraSpaceOnTop": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "editor.find.autoFindInSelection": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "editor.cursorSmoothCaretAnimation": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "editor.cursorWidth": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "editor.padding.top": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "editor.padding.bottom": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "editor.smoothScrolling": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "editor.scrollBeyondLastColumn": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "editor.scrollPredominantAxis": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "editor.cursorSurroundingLinesStyle": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "editor.scrollBeyondLastLine": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "editor.renderFinalNewline": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "editor.renderControlCharacters": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "editor.copyWithSyntaxHighlighting": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "editor.dragAndDrop": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "editor.stickyTabStops": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "editor.largeFileOptimizations": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "editor.accessibilitySupport": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "accessibility.signalOptions.volume": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "editor.matchBrackets": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "editor.occurrencesHighlight": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "editor.renderLineHighlightOnlyWhenFocus": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "editor.overviewRulerBorder": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "editor.hideCursorInOverviewRuler": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "editor.unicodeHighlight.ambiguousCharacters": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "editor.unicodeHighlight.invisibleCharacters": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "editor.unicodeHighlight.nonBasicASCII": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "workbench.quickOpen.closeOnFocusLost": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "workbench.quickOpen.preserveInput": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "editor.suggest.preview": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "editor.suggest.previewMode": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "editor.suggest.insertMode": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "editor.suggest.matchOnWordStartOnly": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "editor.suggestSelection": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "editor.acceptSuggestionOnCommitCharacter": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "editor.acceptSuggestionOnEnter": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "editor.suggest.localityBonus": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "editor.suggest.showStatusBar": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "editor.snippetSuggestions": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "editor.tabCompletion": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "editor.inlineSuggest.showToolbar": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "editor.inlineSuggest.suppressSuggestions": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "editor.parameterHints.cycle": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "editor.codeLens": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "editor.codeLensFontSize": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "editor.inlayHints.fontSize": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "editor.inlayHints.padding": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "editor.inlayHints.maximumLength": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "editor.guides.highlightActiveIndentation": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "editor.guides.bracketPairs": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "editor.guides.bracketPairsHorizontal": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "editor.guides.highlightActiveBracketPair": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "editor.bracketPairColorization.independentColorPoolPerBracketType": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "editor.stickyScroll.maxLineCount": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "editor.stickyScroll.scrollWithEditor": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "breadcrumbs.enabled": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "breadcrumbs.filePath": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "breadcrumbs.symbolPath": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "breadcrumbs.icons": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "breadcrumbs.showArrays": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "breadcrumbs.showBooleans": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "breadcrumbs.showClasses": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "breadcrumbs.showConstants": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "breadcrumbs.showConstructors": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "breadcrumbs.showEnumMembers": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "breadcrumbs.showEnums": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "breadcrumbs.showFields": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "breadcrumbs.showFiles": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "breadcrumbs.showFunctions": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "breadcrumbs.showInterfaces": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "breadcrumbs.showMethods": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "breadcrumbs.showModules": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "breadcrumbs.showObjects": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "breadcrumbs.showPackages": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "breadcrumbs.showProperties": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "breadcrumbs.showStructs": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "breadcrumbs.showVariables": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "workbench.reduceMotion": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "workbench.editor.emptyWindowText": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "workbench.settings.useSplitJSON": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "workbench.editor.showTabs": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "workbench.editor.pinnedTabsOnSeparateRow": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "workbench.editor.pinnedTabSizing": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "workbench.editor.tabSizing": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "workbench.experimental.modernUIEditorTabStyle": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "workbench.editor.wrapTabs": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "workbench.editor.tabCloseButton": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "workbench.editor.tabActionCloseVisibility": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "workbench.editor.tabActionUnpinVisibility": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "workbench.editor.tabActionLocation": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "workbench.editor.alwaysShowEditorActions": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "workbench.editor.highlightModifiedTabs": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "workbench.editor.labelFormat": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "workbench.editor.restoreViewState": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "workbench.editor.closeOnFileDelete": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "workbench.editor.decorations.colors": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "workbench.editor.decorations.badges": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "workbench.editor.focusRecentEditorAfterClose": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "workbench.editor.closeEmptyGroups": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "workbench.editor.splitSizing": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "workbench.editor.limit.enabled": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "workbench.editor.limit.perEditorGroup": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "editor.dimUnfocusedEditors": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "workbench.tree.renderIndentGuides": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "workbench.tree.enableStickyScroll": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "workbench.tree.expandMode": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "workbench.list.smoothScrolling": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "workbench.list.keyboardNavigation": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "explorer.openEditors.visible": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "explorer.incrementalNaming": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "explorer.confirmDragAndDrop": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "explorer.confirmDelete": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "explorer.confirmPasteNative": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "explorer.sortOrder": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "explorer.decorations.badges": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "explorer.decorations.colors": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "explorer.fileNesting.enabled": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "explorer.fileNesting.expand": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "explorer.fileNesting.patterns": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "search.showLineNumbers": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "search.decorations.colors": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "search.collapseResults": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "search.useIgnoreFiles": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "search.useGlobalIgnoreFiles": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "search.quickOpen.includeSymbols": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "search.searchEditor.doubleClickBehaviour": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "files.autoSaveDelay": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "files.hotExit": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "files.restoreUndoStack": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "terminal.integrated.tabs.enabled": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "terminal.integrated.tabs.hideCondition": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "terminal.integrated.tabs.location": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "terminal.integrated.tabs.showActiveTerminal": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "terminal.integrated.minimumContrastRatio": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "terminal.integrated.smoothScrolling": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "terminal.integrated.stickyScroll.enabled": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "terminal.integrated.stickyScroll.maxLineCount": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "terminal.integrated.suggest.enabled": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "terminal.integrated.shellIntegration.enabled": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "terminal.integrated.defaultProfile.linux": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "terminal.integrated.defaultProfile.osx": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "terminal.integrated.defaultProfile.windows": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "terminal.integrated.enableMultiLinePasteWarning": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "terminal.integrated.enablePersistentSessions": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "terminal.integrated.persistentSessionReviveProcess": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "terminal.integrated.letterSpacing": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "terminal.integrated.cursorWidth": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "terminal.integrated.customGlyphs": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "terminal.integrated.gpuAcceleration": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "terminal.integrated.mouseWheelScrollSensitivity": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "git.decorations.enabled": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "git.autorefresh": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "git.autoRepositoryDetection": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "git.detectSubmodules": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "git.showPushSuccessNotification": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "git.enableSmartCommit": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "git.confirmSync": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "git.openRepositoryInParentFolders": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "git.pruneOnFetch": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "git.branchProtectionPrompt": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "scm.defaultViewMode": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "scm.showHistoryGraph": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "scm.alwaysShowRepositories": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "scm.diffDecorations": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "diffEditor.ignoreTrimWhitespace": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "diffEditor.renderSideBySide": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "diffEditor.wordWrap": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "diffEditor.hideUnchangedRegions.enabled": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "diffEditor.showMoves": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "diffEditor.diffAlgorithm": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "diffEditor.renderIndicators": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "diffEditor.codeLens": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "mergeEditor.enabled": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "github.copilot.enable": {
+    "status": "external_tool",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "github.copilot.nextEditSuggestions.enabled": {
+    "status": "external_tool",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "gitlens.ai.model": {
+    "status": "external_tool",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "gitlens.ai.vscode.model": {
+    "status": "external_tool",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "claudeCode.preferredLocation": {
+    "status": "external_tool",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "chat.editor.fontSize": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "chat.editor.lineHeight": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "inlineChat.holdForSpeech": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "editor.dropIntoEditor.enabled": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "editor.pasteAs.showPasteSelector": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "scm.startUpdateNotifications": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "problems.showWarnings": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "problems.showInfos": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "problems.showCurrentInStatus": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "problems.decorations.enabled": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "problems.autoReveal": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "problems.sortOrder": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "custom-ui-style.electron": {
+    "status": "external_tool",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "custom-ui-style.stylesheet": {
+    "status": "external_tool",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "editor.colorDecorators": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "editor.colorDecoratorsLimit": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "css.validate": {
+    "status": "extension_review",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "css.hover.documentation": {
+    "status": "extension_review",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "css.hover.references": {
+    "status": "extension_review",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "css.completion.completePropertyWithSemicolon": {
+    "status": "extension_review",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "css.completion.triggerPropertyValueCompletion": {
+    "status": "extension_review",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "css.lint.emptyRules": {
+    "status": "extension_review",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "css.lint.duplicateProperties": {
+    "status": "extension_review",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "css.lint.zeroUnits": {
+    "status": "extension_review",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "css.lint.unknownAtRules": {
+    "status": "extension_review",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "css.lint.compatibleVendorPrefixes": {
+    "status": "extension_review",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "emmet.showExpandedAbbreviation": {
+    "status": "extension_review",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "emmet.includeLanguages": {
+    "status": "extension_review",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "markdown.preview.lineHeight": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "markdown.preview.typographer": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "editor.ghostText.enabled": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "workbench.editor.inlineSuggest.support.enabled": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "diffEditor.overviewRulerBorder": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  },
+  "notebook.stickyScroll.enabled": {
+    "status": "unmapped",
+    "note": "No verified mapping applied; review source setting before claiming equivalence."
+  }
+}

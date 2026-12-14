@@ -1,0 +1,155 @@
+{
+  "$schema": "https://zed.dev/schema/themes/v0.2.0.json",
+  "name": "Rosé Pine Dawn",
+  "author": "thaihai-swe (VS Code conversion)",
+  "themes": [
+    {
+      "name": "Rosé Pine Dawn",
+      "appearance": "light",
+      "style": {
+        "toolbar.background": "#f2e9e1",
+        "text.muted": "#716d8a",
+        "text.disabled": "#797593A8",
+        "editor.background": "#faf4ed",
+        "search.match_background": "#ea9d3466",
+        "editor.foreground": "#575279",
+        "editor.active_line.background": "#f2e9e180",
+        "editor.document_highlight.bracket_background": "#907aa922",
+        "error": "#b4637a",
+        "tab_bar.background": "#f2e9e1",
+        "editor.gutter.background": "#faf4ed",
+        "elevated_surface.background": "#fffaf3",
+        "editor.indent_guide_active": "#56949Fcc",
+        "editor.indent_guide": "#56949F40",
+        "info": "#56949f",
+        "editor.active_line_number": "#575279",
+        "editor.line_number": "#797593",
+        "border.variant": "#6e6a8626",
+        "warning": "#ea9d34",
+        "editor.invisible": "#9893a580",
+        "border": "#6e6a8640",
+        "border.focused": "#d7827ecc",
+        "created": "#ea9d34",
+        "deleted": "#797593",
+        "ignored": "#9893a5",
+        "modified": "#963853",
+        "element.selected": "#dfdad999",
+        "element.hover": "#f2e9e180",
+        "scrollbar.thumb.background": "#6e6a8614",
+        "scrollbar.thumb.hover_background": "#6e6a8626",
+        "panel.background": "#f4eadc",
+        "text": "#575279",
+        "status_bar.background": "#faf4ed",
+        "tab.active_background": "#faf4ed",
+        "tab.inactive_background": "#6e6a8614",
+        "terminal.ansi.black": "#f2e9e1",
+        "terminal.ansi.blue": "#56949f",
+        "terminal.ansi.bright_black": "#9893a5",
+        "terminal.ansi.bright_blue": "#56949f",
+        "terminal.ansi.bright_cyan": "#d7827e",
+        "terminal.ansi.bright_green": "#286983",
+        "terminal.ansi.bright_magenta": "#907aa9",
+        "terminal.ansi.bright_red": "#b4637a",
+        "terminal.ansi.bright_white": "#575279",
+        "terminal.ansi.bright_yellow": "#ea9d34",
+        "terminal.ansi.cyan": "#d7827e",
+        "terminal.ansi.green": "#286983",
+        "terminal.ansi.magenta": "#907aa9",
+        "terminal.ansi.red": "#b4637a",
+        "terminal.ansi.white": "#575279",
+        "terminal.ansi.yellow": "#ea9d34",
+        "terminal.background": "#faf4ed",
+        "terminal.foreground": "#575279",
+        "title_bar.background": "#f2e9e1",
+        "background": "#faf4ed",
+        "surface.background": "#f4eadc",
+        "players": [
+          {
+            "cursor": "#575279",
+            "background": "#575279",
+            "selection": "#dfdad9"
+          }
+        ],
+        "syntax": {
+          "comment": {
+            "color": "#726e7c",
+            "font_style": "italic"
+          },
+          "comment.doc": {
+            "color": "#726e7c",
+            "font_style": "italic"
+          },
+          "keyword": {
+            "color": "#286983"
+          },
+          "operator": {
+            "color": "#286983"
+          },
+          "string": {
+            "color": "#ea9d34"
+          },
+          "string.escape": {
+            "color": "#286983"
+          },
+          "string.regex": {
+            "color": "#ea9d34"
+          },
+          "number": {
+            "color": "#d7827e"
+          },
+          "constant": {
+            "color": "#56949f"
+          },
+          "boolean": {
+            "color": "#286983"
+          },
+          "function": {
+            "color": "#286983"
+          },
+          "function.method": {
+            "color": "#286983"
+          },
+          "type": {
+            "color": "#56949f"
+          },
+          "constructor": {
+            "color": "#d7827e"
+          },
+          "variable": {
+            "color": "#d7827e"
+          },
+          "variable.parameter": {
+            "color": "#907aa9"
+          },
+          "property": {
+            "color": "#d7827e"
+          },
+          "punctuation": {
+            "color": "#797593"
+          },
+          "punctuation.bracket": {
+            "color": "#797593"
+          },
+          "tag": {
+            "color": "#56949f"
+          },
+          "attribute": {
+            "color": "#ea9d34"
+          },
+          "namespace": {
+            "color": "#56949f"
+          },
+          "label": {
+            "color": "#d7827e"
+          },
+          "title": {
+            "font_weight": 700
+          },
+          "special": {
+            "color": "#286983"
+          }
+        }
+      }
+    }
+  ]
+}
