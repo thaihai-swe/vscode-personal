@@ -1,0 +1,57 @@
+[
+  {
+    "label": "Git: status",
+    "command": "git status --short --branch",
+    "cwd": "$ZED_WORKTREE_ROOT"
+  },
+  {
+    "label": "Git: diff",
+    "command": "git diff",
+    "cwd": "$ZED_WORKTREE_ROOT"
+  },
+  {
+    "label": "Git: recent history",
+    "command": "git log -15 --oneline",
+    "cwd": "$ZED_WORKTREE_ROOT"
+  },
+  {
+    "label": "Dotnet: build",
+    "command": "dotnet build",
+    "cwd": "$ZED_WORKTREE_ROOT"
+  },
+  {
+    "label": "Dotnet: test",
+    "command": "dotnet test",
+    "cwd": "$ZED_WORKTREE_ROOT"
+  },
+  {
+    "label": "Python: tests",
+    "command": "python -m pytest",
+    "cwd": "$ZED_WORKTREE_ROOT"
+  },
+  {
+    "label": "Python: lint",
+    "command": "ruff check .",
+    "cwd": "$ZED_WORKTREE_ROOT"
+  },
+  {
+    "label": "Node: test",
+    "command": "npm test",
+    "cwd": "$ZED_WORKTREE_ROOT"
+  },
+  {
+    "label": "Node: build",
+    "command": "npm run build",
+    "cwd": "$ZED_WORKTREE_ROOT"
+  },
+  {
+    "label": "Terraform: validate",
+    "command": "terraform validate",
+    "cwd": "$ZED_WORKTREE_ROOT"
+  },
+  {
+    "label": "Docker: compose config",
+    "command": "docker compose config",
+    "cwd": "$ZED_WORKTREE_ROOT"
+  }
+]

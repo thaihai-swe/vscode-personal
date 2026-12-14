@@ -1,0 +1,28 @@
+{
+  "Engineering decision": {
+    "prefix": "adr",
+    "body": [
+      "# ${1:Decision}",
+      "",
+      "## Context",
+      "${2:Context}",
+      "",
+      "## Decision",
+      "${3:Decision}",
+      "",
+      "## Consequences",
+      "${0:Consequences}"
+    ],
+    "description": "Engineering decision record"
+  },
+  "Mermaid flowchart": {
+    "prefix": "mermaidflow",
+    "body": [
+      "```mermaid",
+      "flowchart TD",
+      "    A[Start] --> B[${1:Step}]",
+      "```",
+      "$0"
+    ]
+  }
+}
