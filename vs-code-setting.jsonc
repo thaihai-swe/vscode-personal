@@ -60,9 +60,8 @@
     // ----------------------------------------------------------------------
     // Long-session comfort. Clear text, generous leading, and low motion.
     // ======================================================================
-  "editor.fontFamily": "'SF Mono', 'SFMono-Regular', 'Lilex', 'JetBrains Mono', 'JetBrainsMono
- Nerd Font', 'JetBrainsMono Nerd Font', 'IBM Plex Mono', 'Monaspace Neon', 'Fira Code', 'Menlo',
- 'Monaco', monospace",    "editor.fontSize": 15,
+    "editor.fontFamily": "'SF Mono', 'SFMono-Regular', 'Lilex', 'JetBrains Mono', 'JetBrainsMono Nerd Font', 'IBM Plex Mono', 'Monaspace Neon', 'Fira Code', 'Menlo', 'Monaco', monospace",
+    "editor.fontSize": 15,
     "editor.fontWeight": "400",
     // 24px line height provides an exact 1.6x buffer ratio matching Zed's comfortable 1.618 golden ratio (15px * 1.618 ≈ 24.27px).
     "editor.lineHeight": 24,
